@@ -39,7 +39,7 @@ label = tk.Label(root, text="This software will copy and process Cylon Meter dat
                             "until you have 54 meter files in the Renamed_xlsx folder                   "
                             "Now Copy the files from the Renamed_xlsx folder to a memory stick "
                             "for further use on a PC with Excel as this PC does not have Excel"
-                 , wraplength=380, font=("Arial)", 10))
+                 , wraplength=280, font=("Arial)", 10))
 label.pack(padx=10, pady=40)
 
 root.mainloop()
