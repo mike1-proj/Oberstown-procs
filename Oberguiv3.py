@@ -4,12 +4,12 @@ import os
 
 
 """ Author Michael McNerney.
-This code is a GUI for running the processing of CSV data log files module which is contained in another windows exe 
-file on Oberstown supervisor PC.
+This code is a GUI code update for the processing of CSV data log files using the processing module which is contained 
+in another windows exe file on Oberstown supervisor PC.
 It calls the main data log processing exe file and that process delivers a "completion" info message at the end 
 to confirm to the user when the process is complete. To run it again the app has to be shut down and restarted
 This version updated 19/12/2026 to account for re write of File_Processver4 as File_Processver5 and the subsequent
-new location path of the exe file after recent installer process"""
+possible new location path of the exe file when first  installed"""
 root = tk.Tk()
 
 root.geometry("600x500")
